@@ -1,5 +1,26 @@
 # MicWizard
 
+> [!IMPORTANT]
+> **MicWizard has moved into [RFutils](https://github.com/stoatworks-labs/RFutils).** Everything
+> MicWizard does — discovering Shure, Sennheiser and AES67/Dante receivers, audio, battery and RF
+> metering, the headphone cue (output choice, Solo/Mix, USB-input cue for analogue receivers),
+> Dante routing through Companion, and Collect diagnostics — is RFutils' **Monitor** tab, beside
+> WWB/WSM file conversion and frequency coordination. New features and fixes land there. This
+> repository and its releases stay up, but are no longer developed.
+>
+> - **Get RFutils:** [stoatworks-labs.com/software/rfutils](https://stoatworks-labs.com/software/rfutils/)
+>   · [GitHub](https://github.com/stoatworks-labs/RFutils)
+>   · [Releases](https://github.com/stoatworks-labs/RFutils/releases)
+> - **Moving across:** RFutils runs in your browser — open it as `http://localhost:8420` on the same
+>   machine. Your `companion-routes.json` moves from `~/Library/Application Support/MicWizard/` to
+>   `~/.rfutils/`, and RFutils' Monitor tab offers to import it; USB-input mappings need setting
+>   once more. Details: [Coming from MicWizard](https://github.com/stoatworks-labs/RFutils#micwizard--monitor).
+> - The output picker, Solo/Mix, USB-input cue, Collect diagnostics and the config import arrive
+>   with the first RFutils release after v0.4.6. As with MicWizard, none of the monitoring has
+>   yet been run against real receivers.
+>
+> The rest of this page describes MicWizard as last released (v0.2.3).
+
 [![ci](https://github.com/stoatworks-labs/MicWizard/actions/workflows/ci.yml/badge.svg)](https://github.com/stoatworks-labs/MicWizard/actions/workflows/ci.yml)
 
 > **AI-assisted project.** This codebase was created with [Claude](https://claude.com/claude-code)
